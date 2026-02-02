@@ -1,0 +1,26 @@
+buildscript {
+    ext {
+        buildToolsVersion = "36.0.0"
+        minSdkVersion = 24
+        compileSdkVersion = 34
+        targetSdkVersion = 34
+        ndkVersion = "27.1.12297006"
+        kotlinVersion = "2.1.20"
+        googlePlayServicesAuthVersion = "19.2.0"
+        googlePlayServicesVersion = "20.6.0"  // ADD THIS LINE
+    }
+    repositories {
+        google()
+        mavenCentral()
+    }
+    dependencies {
+        classpath("com.android.tools.build:gradle")
+        classpath("com.facebook.react:react-native-gradle-plugin")
+        classpath("org.jetbrains.kotlin:kotlin-gradle-plugin")
+        classpath("com.google.gms:google-services:4.3.15")
+        // REMOVE THIS DUPLICATE LINE:
+        // classpath("com.google.gms:google-services:4.3.10")
+    }
+}
+
+apply plugin: "com.facebook.react.rootproject"

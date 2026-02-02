@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "168222188151",
+    "project_id": "aquarerun243",
+    "storage_bucket": "aquarerun243.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:168222188151:android:8fa3746718e44a74e0dc72",
+        "android_client_info": {
+          "package_name": "com.aquarerun5"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "168222188151-fkfql9jjs0d6u75j6lotlb3dqo7msv11.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.aquarerun5",
+            "certificate_hash": "5e8f16062ea3cd2c4a0d547876baa6f38cabf625"
+          }
+        },
+        {
+          "client_id": "168222188151-6s16v5rh9t24gpm9htv5ghkibapnd48i.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBL6pkjigmOVjz-Ag16O2R-1dW4XjJHgqI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "168222188151-6s16v5rh9t24gpm9htv5ghkibapnd48i.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
